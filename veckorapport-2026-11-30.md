@@ -1,77 +1,76 @@
-# Efterplan — 2026-11-30
+# Efterplan Veckorapport — 2026-11-30
 
-🔢 Sessions: GA4 SAKNAS — molnsandlåda utan GA4-connector. DEL 1 ej genomförd.
+> Genererad automatiskt av GitHub Actions (`.github/workflows/weekly-report.yml`).
 
-🔧 Uptime: ej verifierbar (proxy blockerar efterplan.se från molnsandlåda) | Sårbarheter: 0 (ga4-dashboard) | npm outdated: stripe 22.6.2→23.2.0 (T275 ☐), supabase-js 2.119.2 OK
-   - Inga nya TODO/FIXME i .js/.html
-   - auth-modal.html: saknar meta description — hanterat sedan T274 ✔ (X-Robots-Tag: noindex)
+---
 
-📣 Tre öppna owner-actions bromsar mer än kodkvalitet: T329 (Google Ads Script ej exporterat sedan 2026-10-05), T322 (ID-krock roadmap, PR #183 väntar), T315 (community-scan PR #179 väntar sedan 2026-11-16). Åtgärda T329 och T315 denna vecka.
+## 🔢 Nyckeltal (7 dagar — GA4)
 
-🎫 Nya tickets: inga — inga nya kodfynd utöver redan spårade tickets.
+| Mått | Värde |
+|------|-------|
+| Sessions | **57** |
+| Users | 53 |
+| Engagement rate | 63.2% |
+| Organisk andel | 36 (63.2%) |
+| onboarding_start | 0 (0.0% av sessions) |
+| plan_generated | 0 (0.0% av onboarding_start) |
+| task_completed | 0 |
 
-✅ Status-snapshot:
-| Kategori | Antal |
-|----------|-------|
-| Klara (✔) | 244 |
-| Pågår (⧖) | 13 |
-| Ej startade (☐) | 40 |
+**Kanaler:**
 
-## Öppna Owner-actions (prioritet)
+- Organic Search: 36
+- Direct: 19
+- Organic Social: 2
 
-| Ticket | Titel | Ålder |
-|--------|-------|-------|
-| T329 🟠 | Google Ads Script ej exporterat sedan 2026-10-05 | +55 dagar |
-| T315 🟡 | Granska community-scan PR #179 | +14 dagar |
-| T322 🟢 | ID-krock i roadmap — numrera om PR #183 | +7 dagar |
-| T275 🟡 | stripe 22.6.2 → 23.x (breaking change, v. nu 23.2.0) | +56 dagar |
+## 🤖 Trafik från AI-assistenter (28 dagar — GA4)
 
-## Pågår (⧖, urval)
+_Inga sessioner från ChatGPT, Perplexity, Copilot, Gemini, Claude m.fl. ännu._
 
-- T060 Push-notiser — koden finns bara på unopened branch `origin/codex/t060-checkpoints`, ej på main
-- T079 Betald byrålisting — affärsmodell ej beslutad
-- T081 Drop-off-analys
-- T123 De-inlining utility-klasser
+## 🔍 GSC — Sidor på position 11–25 (90 dagar)
 
-## DEL 1 — GA4
+| Pos | Klick | Visn | CTR | Sida |
+|-----|-------|------|-----|------|
+| 16.5 | 18 | 8097 | 0.2% | `/gravsten.html` |
+| 23.4 | 1 | 2308 | 0.0% | `/vad-kostar-en-begravning.html` |
+| 15.2 | 3 | 512 | 0.6% | `/bankkonto-dodsfall.html` |
+| 18.8 | 1 | 191 | 0.5% | `/eftersandning-post-dodsbo.html` |
+| 13.5 | 0 | 63 | 0.0% | `/internationellt-arv.html` |
+| 17.2 | 0 | 62 | 0.0% | `/dodsbo-bil.html` |
+| 13.9 | 0 | 8 | 0.0% | `/om.html` |
 
-GA4 SAKNAS — hoppa över DEL 1. Ingen GA4-connector ansluten till molnsandlådan.
+## 🟢 Uptime
 
-## DEL 2 — Kodaudit
+| Path | Status | Tid |
+|------|--------|-----|
+| `/` | 200 | 0.73s |
+| `/sambo-arv.html` | 200 | 0.36s |
+| `/efterlevandepension.html` | 200 | 0.23s |
+| `/dodsbo-bostadsratt.html` | 200 | 0.23s |
+| `/vad-gora-nar-nagon-dor.html` | 200 | 0.12s |
 
-```
-=MISSING META=
-./auth-modal.html  ← T274 ✔ (X-Robots-Tag: noindex, ej indexerbar sida)
+## 📊 Git-aktivitet
 
-=TODOS=
-(inga)
+- **6** commits, **4** filer ändrade
 
-=GA4 EVENTS= (app.js)
-184: track('premium_activated')
-287: track('onboarding_start')
-372: track('onboarding_step', { step })
-430: track('checkbox_toggle', { key })
-446: track('plan_generated', { relation, has_death_date })
-1150: track('deadline_dates_computed')
-1201: track('note_saved', { task })
-1358: track('preview_cta_clicked')
-1759: track('bill_added')
-→ Komplett event-täckning, inga saknade calls.
+### Commits
 
-=VULNS=
-ga4-dashboard: {'info':0,'low':0,'moderate':0,'high':0,'critical':0,'total':0}
+- `1c9cc81 Merge pull request #191 from joju91/drift/2026-11-30`
+- `aefaa36 Drift 2026-11-30: T315 + PR #190, T329 fortfarande utan Ads-export`
+- `e0682f7 Veckorapport 2026-11-30: inga nya tickets, 0 vulns, owner-actions T329/T315/T322 öppna`
+- `06436fc Merge pull request #189 from joju91/drift/2026-11-26`
+- `7480aaa Drift 2026-11-26: T330 Ads-rapport visar senaste exportdatum, T329 Owner-ticket`
+- `fbf1bb1 Google Ads-rapport 2026-11-23 (auto, GitHub Actions)`
 
-=OUTDATED (package-lock.json)=
-stripe:              22.6.2 → 23.2.0 (major, T275 ☐)
-@supabase/supabase-js: 2.119.2 = latest ✔
-```
+## 🔧 Teknisk audit
 
-Live-check: ej genomförbar (proxy 403 Forbidden för efterplan.se från molnsandlåda).
+- **npm audit (ga4-dashboard):** 0 critical · 0 high · 0 moderate · 0 low
+- **Live-sajt:** 200 på 0.73s
 
-## DEL 3 — Roadmap-status
+## 🗺️ Roadmap-status
 
-```
-Klara:       244
-Pågår:        13
-Ej startade:  40
-```
+| Status | Antal |
+|--------|-------|
+| ✔ Klara | 263 |
+| ⧖ Pågår | 15 |
+| ☐ Ej startade | 49 |
+
