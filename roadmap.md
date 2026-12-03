@@ -977,7 +977,7 @@ Inga nya tickets. Alla granskningsfynd hade befintliga ☐/✔-tickets:
 
 | ID | Task | Date | Phase | Source | Priority | Type | Status |
 |----|------|------|-------|--------|----------|------|--------|
-| T315 | **Owner:** Granska community-scan PR #179 (2 nya RikaTillsammans-trådar, svarsförslag i `community-watch.md`). Bestäm om du svarar själv; merga eller stäng PR:n. Inget postas automatiskt. https://github.com/joju91/Efterplan/pull/179 — **2026-11-30:** ny community-scan PR #190 (1 ny tråd) väntar också: https://github.com/joju91/Efterplan/pull/190 | 2026-11-16 | Drift | Routine community-scan | 🟡 | Marketing | ☐ |
+| T315 | **Owner:** Granska community-scan PR #179 (2 nya RikaTillsammans-trådar, svarsförslag i `community-watch.md`). Bestäm om du svarar själv; merga eller stäng PR:n. Inget postas automatiskt. https://github.com/joju91/Efterplan/pull/179 — **2026-11-30:** ny community-scan PR #190 (1 ny tråd) väntar också: https://github.com/joju91/Efterplan/pull/190 — **2026-12-03:** ny PR #197 (1 ny tråd): https://github.com/joju91/Efterplan/pull/197 | 2026-11-16 | Drift | Routine community-scan | 🟡 | Marketing | ☐ |
 
 ---
 
