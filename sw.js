@@ -1,5 +1,5 @@
 /* Efterplan — Service Worker */
-const CACHE = 'efterplan-v23';
+const CACHE = 'efterplan-v24';
 const ASSETS = [
   './',
   './index.html',
@@ -63,4 +63,24 @@ self.addEventListener('fetch', e => {
   e.respondWith(
     caches.match(e.request).then(cached => cached || fetch(e.request))
   );
+});
+
+// T060: påminnelser dag 7/30/90 — skickas från sidan, visas här.
+self.addEventListener('message', e => {
+  const d = e.data || {};
+  if (d.type !== 'CHECKPOINT_NOTIFY') return;
+  self.registration.showNotification(d.title || 'Efterplan', {
+    body: d.body || '',
+    tag: 'checkpoint-' + d.day,
+    icon: './icon-192.png',
+    badge: './favicon.png',
+    data: { url: './' }
+  });
+});
+self.addEventListener('notificationclick', e => {
+  e.notification.close();
+  e.waitUntil(clients.matchAll({ type: 'window', includeUncontrolled: true }).then(list => {
+    for (const c of list) { if ('focus' in c) return c.focus(); }
+    return clients.openWindow ? clients.openWindow('./') : undefined;
+  }));
 });

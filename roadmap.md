@@ -193,7 +193,7 @@ Each step improves the product or the company in a meaningful way.
 
 | ID | Task | Phase | Source | Priority | Type | Status |
 |----|------|--------|---------|----------|--------|-------|
-| T060 | Push notifications (7/30/90 days) — rättad 2026-08-11: koden finns bara på oihopslagen branch `origin/codex/t060-checkpoints` (commit c4039e5), inte på `main`. Mätt från plan-skapande, inte dödsdatum — ej samma datumlogik som T135. Merga eller bygg om innan T136 antar att den finns. | Fas 5 | 📱 App Plan | 🟠 | Dev | ⧖ |
+| T060 | Påminnelser dag 7/30/90 — byggd om på `main` 2026-12-03 (grenen `codex/t060-checkpoints` var från april utan gemensam historia och används inte). Räknas från plan-skapande. Frivilligt val i plan-headern (tillstånd frågas först när användaren trycker), lugn text, bara senaste passerade dagen skickas. Ingen serverpush: notisen visas när sidan öppnas efter att dagen passerat. Filer: `app.js`, `sw.js` (cache v24), `index.html`, `style.css`. | Fas 5 | 📱 App Plan | 🟠 | Dev | ✔ |
 | T061 | 3–4 static SEO landing pages | Fas 5 | 📱 App Plan | 🟠 | Growth | ✔ |
 | T062 | Extended telemetry | Fas 5 | 📱 App Plan | 🟡 | Analytics | ✔ |
 
