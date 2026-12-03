@@ -16,6 +16,27 @@ läsa tråden i sin helhet först.
 
 ---
 
+## 2026-12-03
+
+**Forum:** RikaTillsammans Forumet (Juridik: familje-, arvs- och förmögenhetsrätt)
+**Tråd:** [Hur underlättar man för sina vänner att hantera ett dödsbo?](https://rikatillsammans.se/forum/t/hur-underlattar-man-for-sina-vanner-att-hantera-ett-dodsbo/123996)
+**Senaste inlägg:** 2026-06-27 (ca.) — verifierat via sökmotorns egen "dagar sedan"-uppgift (159 dagar före dagens datum) samt en separat sökning som bekräftar att tråden senast var aktiv i juni 2026.
+**Fråga:** Trådstartaren planerar sitt eget testamente — ensam, inga barn eller skulder, inga nära släktingar i Sverige, men två nära vänner som är fullt betrodda (en av dem ska även få pengar för att ta hand om ett husdjur). Frågan är hur man i förväg gör det så enkelt som möjligt för vännerna att sköta dödsboet, bland annat om arvingar/delgivning utomlands kan bli ett praktiskt hinder.
+
+**Föreslaget svar:**
+> Bra att du tänker på det i förväg — det gör stor skillnad för den som ska sköta boet efteråt.
+>
+> Det viktigaste är att namnge en testamentsexekutor i testamentet. Då kan den personen agera för dödsboet direkt, utan att behöva samla fullmakter från eventuella arvingar — särskilt skönt om någon arvinge bor utomlands, där till exempel rekommenderat brev med kallelse till bouppteckningen inte alltid fungerar.
+>
+> Konkret kan du underlätta genom att:
+> 1. Ge exekutorn (och gärna en till person) en kopia av testamentet, plus uppgift om var originalet förvaras.
+> 2. Lämna en lista över banker, abonnemang, försäkringar och inloggningar någonstans säkert — det är ofta det som tar mest tid att nysta i efteråt, inte juridiken.
+> 3. Vara tydlig i testamentet om vad som gäller för husdjuret och pengarna som är avsatta för det.
+>
+> Testamentet löser arvsfrågan — en enkel lista över det praktiska (typ de gratis checklistorna på efterplan.se) är ofta det som gör själva boutredningen snabbare för den som tar över.
+
+---
+
 ## 2026-09-07
 
 **Forum:** Flashback Forum (Ekonomi/Juridik)
