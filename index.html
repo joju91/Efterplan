@@ -549,6 +549,10 @@
         <h2 class="plan-title" id="plan-title">Din plan</h2>
         <p class="plan-sub" id="plan-sub">Börja med det som känns minst tungt.</p>
         <p class="plan-dodsbo-def" id="plan-dodsbo-def"></p>
+        <div class="checkpoint-optin" id="checkpoint-optin" hidden>
+          <p>Vill du få en lugn påminnelse efter en vecka, en månad och tre månader? Den visas när du öppnar Efterplan igen.</p>
+          <button type="button" class="btn-ghost btn-sm" onclick="enableCheckpoints()">Ja, påminn mig</button>
+        </div>
         <div class="progress-bar-wrap" id="progress-bar-wrap" aria-hidden="true">
           <div class="progress-bar-fill" id="progress-bar-fill"></div>
         </div>
@@ -1180,7 +1184,7 @@
 <script src="app.js?v=44" defer></script>
 <script>
   if ('serviceWorker' in navigator) {
-    window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js?v=19'));
+    window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js?v=20'));
   }
 </script>
 <!-- Analytics: byt ut efterplan.se mot din domän när du registrerat den -->

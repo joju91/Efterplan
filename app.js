@@ -430,6 +430,82 @@ function updateCheckboxState(key) {
   if (key) track('checkbox_toggle', { key });
 }
 
+// ─── PÅMINNELSER DAG 7/30/90 (T060) ──────────
+// Räknas från att planen skapades (inte dödsdatum — det är T135:s logik).
+// Ingen serverpush: notisen visas första gången sidan öppnas efter att dagen passerat.
+// Tillstånd frågas bara när användaren själv trycker på knappen.
+const CHECKPOINT_KEY  = 'efterplan_checkpoints';
+const CHECKPOINT_DAYS = [7, 30, 90];
+const DAY_MS = 24 * 60 * 60 * 1000;
+
+function loadCheckpoints() {
+  try {
+    const c = JSON.parse(localStorage.getItem(CHECKPOINT_KEY) || 'null');
+    if (c && c.createdAt) { c.sent = c.sent || {}; return c; }
+  } catch (e) {}
+  return null;
+}
+function saveCheckpoints(c) {
+  try { localStorage.setItem(CHECKPOINT_KEY, JSON.stringify(c)); } catch (e) {}
+}
+function ensureCheckpoints() {
+  let c = loadCheckpoints();
+  if (!c) { c = { createdAt: new Date().toISOString(), enabled: false, sent: {} }; saveCheckpoints(c); }
+  return c;
+}
+function checkpointText(day) {
+  if (day === 7)  return 'Det har gått en vecka. När du har ork: öppna planen och se vad som är nästa steg.';
+  if (day === 30) return 'Det har gått en månad. Planen finns kvar när du vill titta på den.';
+  return 'Det har gått tre månader. Det kan vara läge att gå igenom planen en gång till.';
+}
+async function showCheckpointNotification(day) {
+  const title = 'Efterplan';
+  const body = checkpointText(day);
+  try {
+    if ('serviceWorker' in navigator) {
+      const reg = await navigator.serviceWorker.ready;
+      if (reg && reg.active) { reg.active.postMessage({ type: 'CHECKPOINT_NOTIFY', day, title, body }); return; }
+    }
+  } catch (e) {}
+  try { new Notification(title, { body }); } catch (e) {}
+}
+function maybeSendCheckpoints() {
+  if (!('Notification' in window) || Notification.permission !== 'granted') return;
+  const c = loadCheckpoints();
+  if (!c || !c.enabled) return;
+  const t = Date.parse(c.createdAt);
+  if (!Number.isFinite(t)) return;
+  const days = Math.floor((Date.now() - t) / DAY_MS);
+  // Skicka bara den senaste passerade dagen — aldrig flera på en gång.
+  const due = CHECKPOINT_DAYS.filter(d => days >= d && !c.sent[d]);
+  if (!due.length) return;
+  const latest = due[due.length - 1];
+  due.forEach(d => { c.sent[d] = new Date().toISOString(); });
+  saveCheckpoints(c);
+  showCheckpointNotification(latest);
+}
+function renderCheckpointOptIn() {
+  const el = document.getElementById('checkpoint-optin');
+  if (!el) return;
+  const c = loadCheckpoints();
+  const supported = 'Notification' in window;
+  const blocked = supported && Notification.permission === 'denied';
+  if (!supported || blocked || (c && c.enabled)) { el.hidden = true; return; }
+  el.hidden = false;
+}
+async function enableCheckpoints() {
+  if (!('Notification' in window)) return;
+  let perm = Notification.permission;
+  if (perm === 'default') { try { perm = await Notification.requestPermission(); } catch (e) {} }
+  if (perm === 'granted') {
+    const c = ensureCheckpoints();
+    c.enabled = true;
+    saveCheckpoints(c);
+    track('checkpoints_enabled');
+  }
+  renderCheckpointOptIn();
+}
+
 function generatePlan() {
   state.name      = document.getElementById('deceased-name').value.trim();
   state.personnr  = document.getElementById('deceased-personnr').value.trim();
@@ -443,6 +519,8 @@ function generatePlan() {
   renderPlan();
   saveState();
   saveTaskState();
+  ensureCheckpoints();
+  renderCheckpointOptIn();
   track('plan_generated', { relation: state.relation || 'okänd', has_death_date: !!state.deathDate });
   adsConversion(ADS_LABEL_PLAN); // mjuk konvertering — personlig plan skapad
   showScreen('screen-plan');
@@ -3342,6 +3420,9 @@ function takeDirectDocParam() {
       loadBills();
       loadDocuments();
       renderPlan();
+      ensureCheckpoints();
+      renderCheckpointOptIn();
+      maybeSendCheckpoints();
       showScreen('screen-plan');
       if (directDoc) openDocsDirect(directDoc);
       return;

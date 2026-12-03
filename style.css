@@ -3119,3 +3119,8 @@ body {
   .bopp-input-amount { width: 100%; }
   .bopp-select { width: 100%; }
 }
+
+/* T060: påminnelse-val i plan-header */
+.checkpoint-optin { margin: 16px 0; max-width: 62ch; }
+.checkpoint-optin[hidden] { display: none; }
+.checkpoint-optin p { margin: 0 0 8px; color: var(--text-secondary, inherit); }
