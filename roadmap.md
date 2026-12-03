@@ -1002,6 +1002,7 @@ Inga nya tickets. Alla granskningsfynd hade befintliga ☐/✔-tickets:
 | ID | Task | Date | Phase | Source | Priority | Type | Status |
 |----|------|------|-------|--------|----------|------|--------|
 | T329 | **Owner:** Google Ads Script har slutat exportera. `ads_performance` har senaste rad **2026-10-05**, så optimeringsrapporterna 11-09, 11-16 och 11-23 (issue #188) är tomma, och kampanjen optimeras inte. Öppna Google Ads → Verktyg → Massåtgärder → Skript. Kontrollera att skriptet (`scripts/google-ads/ads-script.js`) är aktivt, auktoriserat och schemalagt, och kör det en gång manuellt. Kontrollera också att kampanjen faktiskt ska vara igång: den har kört i 7 veckor utan uppföljning. Kan hänga ihop med T309 (passkey för känsliga åtgärder från 11 nov). (T323–T328 hoppas över, reserverade för omnumreringen i T322.) **2026-11-30:** fortfarande senaste rad 2026-10-05 (56 dagar). **2026-12-03:** fortfarande senaste rad 2026-10-05 (63 dagar). | 2026-11-26 | Drift | Gmail (issue #188) + Supabase | 🟠 | Owner | ☐ |
+| T330 | `scripts/google-ads/optimize.mjs`: när de senaste 30 dagarna saknar data skriver rapporten nu datumet för den senaste exporten och att skriptet har slutat köra, i stället för "behöver installeras". | 2026-11-26 | Drift | Gmail (issue #188) | 🟢 | Dev | ✔ 2026-11-26: `node --check` ok (drift/2026-11-26) |
 
 ---
 
@@ -1009,5 +1010,4 @@ Inga nya tickets. Alla granskningsfynd hade befintliga ☐/✔-tickets:
 
 | ID | Task | Date | Phase | Source | Priority | Type | Status |
 |----|------|------|-------|--------|----------|------|--------|
-| T331 | `@supabase/supabase-js` patch-uppdatering: `package-lock.json` låser 2.119.2, senaste är 2.120.0 (patch, inom `^2.105.4`-intervallet). Kör `npm update @supabase/supabase-js` och committa uppdaterad `package-lock.json`. 0 sårbarheter. Föregångare: T316 ✔ (2.119.0→2.119.2 2026-11-23). Fil: `package-lock.json`. Issue: https://github.com/joju91/Efterplan/issues/195 | 2026-12-03 | Fas 12 | Veckorapport | 🟡 | Dev | ☐ |
-| T330 | `scripts/google-ads/optimize.mjs`: när de senaste 30 dagarna saknar data skriver rapporten nu datumet för den senaste exporten och att skriptet har slutat köra, i stället för "behöver installeras". | 2026-11-26 | Drift | Gmail (issue #188) | 🟢 | Dev | ✔ 2026-11-26: `node --check` ok (drift/2026-11-26) |
+| T331 | `@supabase/supabase-js` patch-uppdatering: `package-lock.json` låser 2.119.2, senaste är 2.120.0 (patch, inom `^2.105.4`-intervallet). Kör `npm update @supabase/supabase-js` och committa uppdaterad `package-lock.json`. 0 sårbarheter. Föregångare: T316 ✔ (2.119.0→2.119.2 2026-11-23). Fil: `package-lock.json`. Issue: https://github.com/joju91/Efterplan/issues/195 | 2026-12-03 | Fas 12 | Veckorapport | 🟡 | Dev | ✔ 2026-12-03: lock 2.119.2→2.120.0 (alla @supabase/*), `npm ci` + import + `node --check api/*.js` ok, 0 sårbarheter (drift/2026-12-03) |
