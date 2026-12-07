@@ -1011,3 +1011,12 @@ Inga nya tickets. Alla granskningsfynd hade befintliga ☐/✔-tickets:
 | ID | Task | Date | Phase | Source | Priority | Type | Status |
 |----|------|------|-------|--------|----------|------|--------|
 | T331 | `@supabase/supabase-js` patch-uppdatering: `package-lock.json` låser 2.119.2, senaste är 2.120.0 (patch, inom `^2.105.4`-intervallet). Kör `npm update @supabase/supabase-js` och committa uppdaterad `package-lock.json`. 0 sårbarheter. Föregångare: T316 ✔ (2.119.0→2.119.2 2026-11-23). Fil: `package-lock.json`. Issue: https://github.com/joju91/Efterplan/issues/195 | 2026-12-03 | Fas 12 | Veckorapport | 🟡 | Dev | ✔ 2026-12-03: lock 2.119.2→2.120.0 (alla @supabase/*), `npm ci` + import + `node --check api/*.js` ok, 0 sårbarheter (drift/2026-12-03) |
+
+---
+
+# 🔍 VECKORAPPORT-TICKETS — 2026-12-07
+
+| ID | Task | Date | Phase | Source | Priority | Type | Status |
+|----|------|------|-------|--------|----------|------|--------|
+| T332 | `auth-modal.html` saknar `<meta name="description">`. Alla andra HTML-sidor har det. Lägg till en beskrivning (ca 150 tecken) som beskriver syftet med autentiseringen i Efterplan-kontexten. Fil: `auth-modal.html`. Issue: https://github.com/joju91/Efterplan/issues/199 | 2026-12-07 | Fas 12 | Veckorapport | 🟡 | SEO | ☐ |
+| T333 | `stripe` ny major: `package.json` önskar `22.6.2`, senaste är `23.2.0`. Major-versioner i Stripe SDK kan ha breaking changes i API. Granska changelog för v23 och uppdatera om inga breaking changes påverkar `/api/`-funktionerna. Fil: `package.json`, `api/create-checkout-session.js`. Issue: https://github.com/joju91/Efterplan/issues/200 | 2026-12-07 | Fas 12 | Veckorapport | 🟠 | Dev | ☐ |
