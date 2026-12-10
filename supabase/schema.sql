@@ -105,6 +105,7 @@ create trigger on_auth_user_created
 create or replace function public.bump_plan_updated_at()
 returns trigger
 language plpgsql
+set search_path = public
 as $$
 begin
   new.updated_at = now();
@@ -135,6 +136,11 @@ as $$
 $$;
 
 grant execute on function public.rate_limit_increment(text) to service_role;
+
+-- T334: bara service_role (/api/*) ska kunna räkna upp rate limits, och
+-- triggerfunktionen handle_new_user ska inte gå att anropa via /rest/v1/rpc.
+revoke execute on function public.rate_limit_increment(text) from public, anon, authenticated;
+revoke execute on function public.handle_new_user() from public, anon, authenticated;
 
 -- ───────────────────────────────────────────────
 -- Row Level Security
