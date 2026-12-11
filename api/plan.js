@@ -15,7 +15,7 @@ const sv = d => d.toLocaleDateString('sv-SE', { year: 'numeric', month: 'long', 
 
 function toBool(v) { return v === true || v === 'true' || v === '1' || v === 1 || v === 'ja'; }
 
-function parseInput(req) {
+export function parseInput(req) {
   const src = req.method === 'POST' ? (typeof req.body === 'string' ? JSON.parse(req.body || '{}') : (req.body || {})) : (req.query || {});
   const a = {};
   for (const k of BOOLS) a[k] = toBool(src[k]);
