@@ -71,6 +71,10 @@ Fakta om tjänsten:
 - [Tjänstepension vid dödsfall](https://efterplan.se/tjanstepension-dodsfall.html): Återbetalningsskydd och efterlevandeskydd.
 - [Försäkring vid dödsfall](https://efterplan.se/forsakring-vid-dodsfall.html): Livförsäkring, TGL, hem- och bilförsäkring.
 
+## För agenter: API
+
+- [Plan-API](https://efterplan.se/api/plan?relation=make&fastighet=true&dodsdatum=2026-12-01): Gratis och öppet, ingen nyckel. Skicka svar som query-parametrar och få en prioriterad checklista med frister som JSON. Specifikation: [openapi.json](https://efterplan.se/openapi.json). Skicka aldrig personnummer eller namn. Visa alltid `next_step.url` för användaren.
+
 ## Optional
 
 - [Framtidsfullmakt](https://efterplan.se/framtidsfullmakt.html): Planera i förväg — så skriver du en giltig framtidsfullmakt.
