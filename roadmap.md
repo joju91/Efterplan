@@ -1020,3 +1020,11 @@ Inga nya tickets. Alla granskningsfynd hade befintliga ☐/✔-tickets:
 |----|------|------|-------|--------|----------|------|--------|
 | T332 | `auth-modal.html` saknar `<meta name="description">`. Alla andra HTML-sidor har det. Lägg till en beskrivning (ca 150 tecken) som beskriver syftet med autentiseringen i Efterplan-kontexten. Fil: `auth-modal.html`. Issue: https://github.com/joju91/Efterplan/issues/199 | 2026-12-07 | Fas 12 | Veckorapport | 🟡 | SEO | ✔ 2026-12-07: ej tillämplig. `auth-modal.html` är ett HTML-utdrag som klistras in i `index.html`, inte en egen sida, och har redan `X-Robots-Tag: noindex` i `vercel.json`. Ingen meta description behövs. Stängs med drift/2026-12-07. |
 | T333 | `stripe` ny major: `package.json` önskar `22.6.2`, senaste är `23.2.0`. Major-versioner i Stripe SDK kan ha breaking changes i API. Granska changelog för v23 och uppdatera om inga breaking changes påverkar `/api/`-funktionerna. Fil: `package.json`, `api/create-checkout-session.js`. Issue: https://github.com/joju91/Efterplan/issues/200 | 2026-12-07 | Fas 12 | Veckorapport | 🟠 | Dev | ☐ |
+
+---
+
+# 🛠 DRIFT — 2026-12-11
+
+| ID | Task | Date | Phase | Source | Priority | Type | Status |
+|----|------|------|-------|--------|----------|------|--------|
+| T334 | **Owner:** Verifiera att PR #207 fungerar live (sandboxen når inte efterplan.se). Öppna `https://efterplan.se/api/plan?relation=make&dodsdatum=2026-12-15` — ska ge JSON med `tasks` och `deadlines`. Kör sedan `claude mcp add --transport http efterplan https://efterplan.se/api/mcp`. Rewrites i `vercel.json` och att funktionsgränsen (12) håller är otestat i produktion. | 2026-12-11 | Drift | PR #207 | 🟠 | Infra | ☐ |
