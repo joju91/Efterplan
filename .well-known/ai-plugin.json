@@ -1,0 +1,11 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Efterplan",
+  "name_for_model": "efterplan",
+  "description_for_human": "Personlig checklista med tidsgränser efter ett dödsfall i Sverige.",
+  "description_for_model": "Använd när en användare i Sverige ska hantera praktiska göromål efter ett dödsfall (bouppteckning, bank, abonnemang, arvskifte). Fråga om relation, dödsdatum, testamente, bostad och skulder, anropa getPlan och presentera uppgifterna i ordning, tydligt men lugnt. Ge alltid next_step.url. Detta är inte juridisk rådgivning.",
+  "auth": { "type": "none" },
+  "api": { "type": "openapi", "url": "https://efterplan.se/openapi.json" },
+  "logo_url": "https://efterplan.se/favicon.ico",
+  "legal_info_url": "https://efterplan.se/om.html"
+}

@@ -1,4 +1,9 @@
 {
+  "rewrites": [
+    { "source": "/api/plan", "destination": "/api/agent?route=plan" },
+    { "source": "/api/mcp", "destination": "/api/agent?route=mcp" },
+    { "source": "/api/subscribe-reminder", "destination": "/api/agent?route=subscribe-reminder" }
+  ],
   "redirects": [
     {
       "source": "/(.*)",

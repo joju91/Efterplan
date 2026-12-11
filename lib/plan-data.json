@@ -1,0 +1,688 @@
+[
+ {
+  "id": "konstatera_dodsfall",
+  "title": "Konstatera dödsfallet",
+  "description": "Om dödsfallet var oväntat eller plötsligt — ring 112 omedelbart.\n\nOm personen avled hemma efter en längre tids sjukdom ringer du jourhavande läkare via 1177 — de skickar en läkare som utfärdar dödsbeviset. Utan ett utfärdat dödsbevis kan inget annat steg påbörjas.\n\nHar sjukhus, hospice eller läkare redan konstaterat dödsfallet? Då är det här steget klart — bocka av det.",
+  "urgency": "today",
+  "time": "Direkt",
+  "link": null,
+  "phone": [
+   "112",
+   "1177"
+  ],
+  "resources": [],
+  "triggers": [],
+  "broker_handled": false
+ },
+ {
+  "id": "viktiga_dokument",
+  "title": "Hitta viktiga dokument",
+  "description": "Samla dessa på ett ställe — du behöver dem gång på gång de kommande veckorna:\n\nPrioritera:\n— Testamente (bankfack, hos notarie, bland papper)\n— Dödsfallsintyg när det anländer\n— Försäkringsbrev (livförsäkring, TGL via arbetsgivare)\n— Äktenskapsförord eller samboavtal\n— Bankuppgifter och kontoutdrag\n— ID-handlingar (pass, körkort)\n— Fullmakter, avtal och kvitton på lån",
+  "urgency": "today",
+  "time": "ca 1 tim",
+  "link": null,
+  "phone": [],
+  "resources": [
+   {
+    "label": "Skatteverket — beställ dödsfallsintyg",
+    "url": "https://www.skatteverket.se/privat/folkbokforing/dodsfall.html"
+   }
+  ],
+  "triggers": [],
+  "broker_handled": false
+ },
+ {
+  "id": "narmaste_anhörig",
+  "title": "Meddela närstående",
+  "description": "Det här sker i etapper — du behöver inte nå alla på en gång. Börja med de allra närmaste: familj och nära vänner. Övriga kan meddelas under de kommande dagarna. Det är okej att be någon annan hjälpa till. Lägg till personer i listan nedan och bocka av vartefter du når dem.",
+  "urgency": "today",
+  "time": "Din tid",
+  "link": null,
+  "phone": [],
+  "resources": [],
+  "triggers": [],
+  "broker_handled": false
+ },
+ {
+  "id": "begravningsbyra",
+  "title": "Kontakta en begravningsbyrå",
+  "description": "Begravningsbyrån tar hand om kroppen, sköter registreringen hos Skatteverket och hjälper dig planera ceremonin. Du behöver inte ha alla svar klara när du ringer — de guidar dig. Några alternativ:",
+  "urgency": "today",
+  "time": "ca 30 min",
+  "link": null,
+  "phone": [],
+  "resources": [
+   {
+    "label": "Fonus — Sveriges största, hitta byrå nära dig",
+    "url": "https://www.fonus.se"
+   },
+   {
+    "label": "Memorial — rikstäckande kedja",
+    "url": "https://www.memorial.se"
+   },
+   {
+    "label": "SBF — branschförbundets byråsök",
+    "url": "https://www.sbf.se"
+   }
+  ],
+  "triggers": [],
+  "broker_handled": false
+ },
+ {
+  "id": "dodsbevis",
+  "title": "Beställ dödsfallsintyg",
+  "description": "Dödsbeviset utfärdas automatiskt av läkaren. Det du behöver beställa är dödsfallsintyg med släktutredning från Skatteverket — det är detta dokument som banker, försäkringsbolag och myndigheter kräver för att du ska få företräda dödsboet. Ha den avlidnas personnummer tillgängligt.",
+  "urgency": "today",
+  "time": "ca 15 min",
+  "link": "https://www.skatteverket.se/privat/folkbokforing/dodsfall.html",
+  "phone": [
+   "0771-567 567"
+  ],
+  "resources": [],
+  "triggers": [],
+  "broker_handled": false
+ },
+ {
+  "id": "nycklar_post",
+  "title": "Säkra nycklar och eftersänd post",
+  "description": "Ta hand om bostadsnycklar och gör en adressändring för den avlidnes post via adressändring.se. Viktiga brev kan annars gå förlorade. Hade den avlidna digital myndighetspost (Kivra eller Min myndighetspost) blir den normalt inte tillgänglig för dödsboet automatiskt — kontrollera separat om det finns brev där också.",
+  "urgency": "today",
+  "time": "ca 20 min",
+  "link": "https://www.adressandring.se",
+  "phone": [],
+  "resources": [],
+  "triggers": [],
+  "broker_handled": false
+ },
+ {
+  "id": "sorgstod",
+  "title": "Ta hand om dig själv",
+  "description": "Det praktiska tar tid och energi — men sorgen kräver sin egen plats.\n\nDu behöver inte ha allt under kontroll. Det är normalt att känna sig utmattad, arg, lättad, tom eller allt på en gång.\n\nPrata med någon:\n\n— 1177 Sorgelinjen: Ring 1177 och be om att bli kopplad till sorgestöd.\n\n— SPES (Suicidprevention och efterlevandestöd): spes.se, för dig som förlorat någon till självmord.\n\n— Kyrkans stöd: Oavsett tro erbjuder Svenska kyrkan samtalsstöd — kontakta närmaste kyrka.\n\nDet finns ingen tidsgräns för sorg, och du behöver inte vara klar.",
+  "urgency": "today",
+  "time": "Din tid",
+  "link": "https://www.1177.se/liv-halsa/psykisk-halsa/sorg/",
+  "phone": [],
+  "resources": [],
+  "triggers": [],
+  "broker_handled": false
+ },
+ {
+  "id": "fullmakt_dodsbo",
+  "title": "Upprätta fullmakt för dödsboet",
+  "description": "När ni är flera som ärver måste normalt alla godkänna varje åtgärd — vilket snabbt blir tungrott. Lösningen är att alla skriver en fullmakt till en person som får agera för er gemensamt: betala räkningar, kontakta banker och hantera löpande ärenden. Fullmakten måste visas upp i original vid bankbesök.",
+  "urgency": "week",
+  "time": "ca 30 min",
+  "link": null,
+  "phone": [],
+  "resources": [],
+  "triggers": [],
+  "broker_handled": false
+ },
+ {
+  "id": "bouppteckning",
+  "title": "Planera bouppteckningen",
+  "description": "Juridiskt ansvarBouppteckning är ett juridiskt ansvar. Den ska förrättas inom tre månader från dödsfallet och lämnas till Skatteverket inom en månad därefter. Ansvaret ligger på den dödsbodelägare som har egendomen i sin vård — oftast efterlevande make/maka, sambo eller barn. Om boet saknar tillgångar utöver begravningskostnader räcker det ofta med en dödsboanmälan istället.En bouppteckning är en förteckning över den avlidnes tillgångar och skulder. Den ska vara klar inom 3 månader och skickas till Skatteverket inom 4 månader.\n\nÄr boet litet? Om tillgångarna knappt täcker begravnings- och bouppteckningskostnaderna kan du istället göra en dödsboanmälan hos kommunens socialtjänst — det är gratis och enklare. Kontakta socialtjänsten för att se om det gäller dig.\n\nGöra själv: Möjligt om boet är enkelt (bara bankmedel och lösöre). Kräver två utomstående vittnen som inte är arvingar. Sparar 6 500–15 000 kr.\nAnlita jurist: Rekommenderas vid fastighet, företag, testamente eller om arvingarna inte är överens. Byråerna nedan är förslag för att komma igång — det finns många andra jurister och byråer att välja bland.",
+  "urgency": "week",
+  "time": "Kontakta jurist inom veckan",
+  "link": null,
+  "phone": [],
+  "resources": [
+   {
+    "label": "Familjens Jurist — rikstäckande, specialiserade på dödsbon",
+    "url": "https://www.familjens-jurist.se"
+   },
+   {
+    "label": "Advokatsamfundet — hitta advokat nära dig",
+    "url": "https://www.advokatsamfundet.se/hitta-advokat"
+   }
+  ],
+  "triggers": [],
+  "broker_handled": false
+ },
+ {
+  "id": "dodsboanmalan",
+  "title": "Gör dödsboanmälan hos kommunens socialtjänst",
+  "description": "Eftersom dödsboets tillgångar bara täcker begravningskostnaden (och det inte finns fastighet eller bostadsrätt) kan ni göra en dödsboanmälan istället för en full bouppteckning — det är gratis och enklare.\n\nSå går det till: Kontakta kommunens socialtjänst (inte Skatteverket — de tar bara emot den färdiga anmälan). Socialtjänsten begär vanligen kontoutdrag för de senaste 3 månaderna och gör ett hembesök i bostaden, som bör lämnas orörd fram till dess.\n\nAnmälan bör vara kommunen tillhanda inom ungefär 2 månader efter dödsfallet — kortare tidsram än bouppteckningens 3–4 månader. Ingen bouppteckning behöver göras, men skulderna försvinner inte — det är bara den formella utredningsplikten som faller bort.",
+  "urgency": "week",
+  "time": "Kontakta kommunen inom veckan",
+  "link": null,
+  "phone": [],
+  "resources": [],
+  "triggers": [
+   "litetDodsbo"
+  ],
+  "broker_handled": false
+ },
+ {
+  "id": "bodelning_paminnelse",
+  "title": "Kontrollera om bodelning behöver göras",
+  "description": "Var den avlidna gift eller sambo kan bodelning behöva göras innan arvet fördelas.\n\nGift: Bodelning omfattar hela giftorättsgodset (det som inte är enskild egendom) — den efterlevande maken/makan har normalt rätt till hälften innan resten går till arvskifte.\nSambo: Bodelning omfattar bara samboegendom (gemensam bostad och bohag som skaffats för gemensamt bruk) — inte hela boet, och bara om den efterlevande sambon begär det inom ett år.",
+  "urgency": "week",
+  "time": "ca 20 min",
+  "link": null,
+  "phone": [],
+  "resources": [],
+  "triggers": [
+   "giftSambo"
+  ],
+  "broker_handled": false
+ },
+ {
+  "id": "fastighet_boende",
+  "title": "Besluta om bostadens framtid",
+  "description": "Ska bostaden säljas, övertas av anhörig, eller hyras ut? Ta detta beslut med alla delägare i boet. Bestämmer ni er för att sälja via mäklare sköter de sedan visning, budgivning och köpekontrakt åt er — det behöver ni inte ha koll på själva.\n\nBor eller bodde ni i en bostadsrätt tillsammans — kontakta bostadsrättsföreningen om hur överlåtelse eller fortsatt boende hanteras. BRF:en behöver godkänna en ny ägare.",
+  "urgency": "week",
+  "time": "Diskussion med familjen",
+  "link": null,
+  "phone": [],
+  "resources": [],
+  "triggers": [
+   "fastighet"
+  ],
+  "broker_handled": false
+ },
+ {
+  "id": "bank_kontakt",
+  "title": "Kontakta banken",
+  "description": "Meddela banken om dödsfallet så att kontona hanteras korrekt. Ha dödsbevis och personnummer redo. Skriv ned vilka banker du känner till nedan — du kan fylla på efterhand.",
+  "urgency": "week",
+  "time": "ca 30 min",
+  "link": null,
+  "phone": [],
+  "resources": [
+   {
+    "label": "Swedbank — dödsbo & efterlevande",
+    "url": "https://www.swedbank.se/privat/mer-fran-swedbank/dodsfall.html"
+   },
+   {
+    "label": "SEB — när någon gått bort",
+    "url": "https://seb.se/privat/dodsfall"
+   },
+   {
+    "label": "Nordea — dödsfall och dödsbo",
+    "url": "https://www.nordea.se/privat/livshändelser/dodsfall/"
+   },
+   {
+    "label": "Handelsbanken — dödsfall",
+    "url": "https://www.handelsbanken.se/sv/privat/livet/dodsfall"
+   },
+   {
+    "label": "Länsförsäkringar Bank — dödsfall",
+    "url": "https://www.lansforsakringar.se/privat/bank/dodsfall/"
+   },
+   {
+    "label": "Skandiabanken — dödsfall",
+    "url": "https://www.skandia.se/bank/dodsfall/"
+   }
+  ],
+  "triggers": [],
+  "broker_handled": false
+ },
+ {
+  "id": "forsakringar",
+  "title": "Gå igenom försäkringar",
+  "description": "Försäkringar kan ge stora belopp som riskerar att aldrig sökas — gör en systematisk genomgång.\n\nTGL (Tjänstegrupplivförsäkring) — De flesta anställda med kollektivavtal har detta. Begravningshjälp: ~29 400 kr till dödsboet. Grundbelopp till partner/barn: upp till ~350 000 kr. Måste sökas manuellt hos t.ex. Afa, Folksam eller KPA.\n\nHitta dolda försäkringar: Gå igenom bankutdrag efter premiebetalningar. Kontakta arbetsgivare och fackförbund. Ring de fyra stora (Folksam, If, Länsförsäkringar, Trygg-Hansa) och fråga om den avlidne hade engagemang.",
+  "urgency": "week",
+  "time": "ca 1–2 timmar",
+  "link": null,
+  "phone": [],
+  "resources": [
+   {
+    "label": "Afa Försäkring — TGL och dödsfall",
+    "url": "https://www.afaforsakring.se/privatperson/dodsfall/"
+   },
+   {
+    "label": "Folksam — anmälan vid dödsfall",
+    "url": "https://www.folksam.se/liv-halsa/nar-nagon-dor"
+   }
+  ],
+  "triggers": [],
+  "broker_handled": false
+ },
+ {
+  "id": "arbetsgivare",
+  "title": "Kontakta arbetsgivaren och fackförbundet",
+  "description": "Meddela arbetsgivaren om dödsfallet. Be dem bekräfta om den avlidne haft TGL (Tjänstegrupplivförsäkring) via kollektivavtal — detta är en livförsäkring som ger skattefritt engångsbelopp och måste sökas aktivt. Kontakta även fackförbundet, många har egna dödsfallsförsäkringar via t.ex. Bliwa eller Folksam.",
+  "urgency": "week",
+  "time": "ca 30 min",
+  "link": null,
+  "phone": [],
+  "resources": [],
+  "triggers": [],
+  "broker_handled": false
+ },
+ {
+  "id": "forsakringskassan",
+  "title": "Kontakta Försäkringskassan",
+  "description": "Försäkringskassan får automatiskt besked om dödsfallet via folkbokföringen — samma uppgift som Skatteverket registrerar. Det stoppar dock inte alltid pågående utbetalningar automatiskt, och det startar aldrig nya förmåner du kan ha rätt till — därför behöver du ändå kontakta dem aktivt.\n\nStoppa manuellt vid behov: Barnbidrag, bostadsbidrag, sjukpenning och andra bidrag avslutas inte alltid automatiskt — kontakta FK för att undvika återkrav.\n\nAnsök om:\n\n— Barnpension: Barn under 20 år kan ha rätt till barnpension om en förälder dör.\n\n— Efterlevandestöd: Om barnpensionen inte räcker får barnet efterlevandestöd upp till 18 år.\n\n— Omställningspension: Efterlevande make/registrerad partner kan ansöka om omställningspension i upp till 12 månader.\n\nKontakta FK på telefon eller logga in på Mina sidor på forsakringskassan.se.",
+  "urgency": "week",
+  "time": "ca 30 min",
+  "link": "https://www.forsakringskassan.se/privatperson/nar-nagon-dor",
+  "phone": [
+   "0771-524 524"
+  ],
+  "resources": [],
+  "triggers": [],
+  "broker_handled": false
+ },
+ {
+  "id": "autogiron_avsluta",
+  "title": "Avsluta autogiron och e-fakturor",
+  "description": "Löpande betalningsuppdrag fortsätter dra pengar från dödsboets konton tills de aktivt avslutas. Bankerna kan ta fram en fullständig lista över aktiva autogiron kopplade till ett konto.\n\nBe banken om listan via närmaste kontor eller digitalt. Avsluta abonnemangen hos respektive leverantör — banken kan spärra betalningarna men inte avsluta avtalen.",
+  "urgency": "later",
+  "time": "ca 1–2 timmar",
+  "link": null,
+  "phone": [],
+  "resources": [],
+  "triggers": [],
+  "broker_handled": false
+ },
+ {
+  "id": "abonnemang",
+  "title": "Avsluta abonnemang och prenumerationer",
+  "description": "Säg upp tjänster en efter en. Använd dokumentgeneratorn för att skapa uppsägningsbrev.",
+  "urgency": "later",
+  "time": "ca 1–2 timmar",
+  "link": null,
+  "phone": [],
+  "resources": [],
+  "triggers": [],
+  "broker_handled": false
+ },
+ {
+  "id": "arvskifte",
+  "title": "Fördela arvet",
+  "description": "När bouppteckningen är klar och godkänd av Skatteverket delas tillgångarna upp mellan arvingarna — enligt testamente eller enligt lag om inget testamente finns. Görs ofta med hjälp av jurist och kan ta tid om ni är oense.",
+  "urgency": "later",
+  "time": "Månader efter dödsfallet",
+  "link": null,
+  "phone": [],
+  "resources": [],
+  "triggers": [],
+  "broker_handled": false
+ },
+ {
+  "id": "avsluta_konton",
+  "title": "Avsluta digitala konton",
+  "description": "Spara viktiga foton och dokument innan du stänger konton. Varje plattform har egna rutiner:\n\nFacebook/Instagram: Kan minnesmärkas eller raderas. Kräver dödsfallsintyg till supporten.\n\nGoogle: Kontrollera \"Hantering av inaktiva konton\" — utan förinställningar kan anhöriga begära data via supporten.\n\nApple/iCloud: Utan en förutbestämd \"digital arvskontakt\" krävs ofta domstolsbeslut för att få ut foton och filer.\n\nSäg även upp betaltjänster som Klarna, PayPal, spelkonton — logga aldrig in med den avlidnes lösenord, använd de officiella vägarna.",
+  "urgency": "later",
+  "time": "ca 1–2 timmar",
+  "link": null,
+  "phone": [],
+  "resources": [],
+  "triggers": [],
+  "broker_handled": false
+ },
+ {
+  "id": "skattedeklaration",
+  "title": "Dödsboets skattedeklaration",
+  "description": "Dödsboet är skattskyldigt och kan behöva lämna in en deklaration. Skatteverket har en egen guide för hur man deklarerar för ett dödsbo — annars går det bra att kontakta en revisor.",
+  "urgency": "later",
+  "time": "Senast 2 maj efter dödsåret",
+  "link": "https://www.skatteverket.se/privat/folkbokforing/narenanhorigdor/deklareradodsbo.4.3528414214b3f87580566e.html",
+  "phone": [],
+  "resources": [],
+  "triggers": [],
+  "broker_handled": false
+ },
+ {
+  "id": "fastighet_forsaljningsadmin",
+  "title": "Visning, budgivning och köpekontrakt",
+  "description": "Om ni säljer bostaden själva (utan mäklare) behöver dödsboet sköta visning, ta emot bud och upprätta köpekontrakt. Ta gärna hjälp av en jurist för själva kontraktet — ett fel här kan bli kostsamt. Anlitar ni mäklare sköter de allt detta åt er.",
+  "urgency": "week",
+  "time": "Veckor",
+  "link": null,
+  "phone": [],
+  "resources": [],
+  "triggers": [
+   "fastighet"
+  ],
+  "broker_handled": true
+ },
+ {
+  "id": "bostadsratt_brf",
+  "title": "Kontakta bostadsrättsföreningen",
+  "description": "Meddela föreningen om dödsfallet och fråga vad som gäller för överlåtelse av bostadsrätten till arvinge eller försäljning. BRF:en behöver godkänna en ny ägare och har egna rutiner för detta.",
+  "urgency": "week",
+  "time": "ca 20 min",
+  "link": null,
+  "phone": [],
+  "resources": [],
+  "triggers": [
+   "fastighet"
+  ],
+  "broker_handled": false
+ },
+ {
+  "id": "lagfart",
+  "title": "Ansök om lagfart",
+  "description": "När en fastighet ärvs måste den nya ägaren ansöka om lagfart hos Lantmäteriet. Ansökan ska göras inom 3 månader från att bouppteckningen registrerats hos Skatteverket. Vid ett rent arvskifte (ingen arvinge betalar de andra) kostar det bara 825 kr i expeditionsavgift — ingen stämpelskatt. Löser en arvinge ut de andra med kontanter och ersättningen når 85 % eller mer av taxeringsvärdet, tillkommer 1,5 % stämpelskatt på den delen.",
+  "urgency": "later",
+  "time": "ca 30 min online",
+  "link": "https://www.lantmateriet.se/sv/fastigheter/agande-och-rattigheter/lagfart/",
+  "phone": [],
+  "resources": [],
+  "triggers": [
+   "fastighet"
+  ],
+  "broker_handled": false
+ },
+ {
+  "id": "lantbruk_fastighet",
+  "title": "Lantbruks- eller skogsfastighet i dödsboet",
+  "description": "Lantbruks- och skogsfastigheter kan ha särskilda regler utöver det som gäller för vanliga bostäder — t.ex. kring virkesförråd, arrendeavtal och jordbruksstöd som ska överföras eller avslutas. Kontakta Skogsstyrelsen eller Jordbruksverket om fastigheten är aktiv, och en jurist som är van vid lantbruksfastigheter för arvskiftet. Läs mer i vår guide om dödsbo och fastighet.",
+  "urgency": "week",
+  "time": "ca 1 timme",
+  "link": null,
+  "phone": [],
+  "resources": [],
+  "triggers": [
+   "lantbruk"
+  ],
+  "broker_handled": false
+ },
+ {
+  "id": "hyresratt_uppsagning",
+  "title": "Säg upp hyreskontrakt",
+  "description": "Hyreskontrakt upphör inte automatiskt vid dödsfall. Säg upp direkt till hyresvärden skriftligen — om det görs inom en månad från dödsfallet är uppsägningstiden normalt en månad. Väntar du längre löper vanlig uppsägningstid (ofta 3 månader). Ha dödsbevis redo.",
+  "urgency": "today",
+  "time": "Gör inom 1 månad — annars löper kontraktet vidare",
+  "link": null,
+  "phone": [],
+  "resources": [],
+  "triggers": [
+   "hyresratt"
+  ],
+  "broker_handled": false
+ },
+ {
+  "id": "foretag_bolagsverket",
+  "title": "Meddela Bolagsverket om dödsfall",
+  "description": "Om den avlidne hade ett aktiebolag eller enskild firma behöver styrelse/dödsbo meddela Bolagsverket.",
+  "urgency": "week",
+  "time": "ca 1 timme",
+  "link": "https://www.bolagsverket.se",
+  "phone": [
+   "0771-670 670"
+  ],
+  "resources": [],
+  "triggers": [
+   "foretag"
+  ],
+  "broker_handled": false
+ },
+ {
+  "id": "foretag_avveckling",
+  "title": "Planera avveckling eller överlåtelse av företaget",
+  "description": "Ska bolaget avvecklas, säljas, eller tas över av en arvinge? Detta är komplext och tidskänsligt — anlita revisor och jurist tidigt.\n\nOm det finns aktiva kunder eller uppdrag: Dödsboet tar automatiskt över ägarens rättigheter och skyldigheter. Kontakta kunderna och informera om dödsfallet — var transparent om vad som händer. Kan pågående avtal inte fullföljas, meddela motparten snarast och diskutera avslut i god anda.\n\nPraktiska steg nu:\n1. Kontakta företagets revisor och redovisningskonsult direkt.\n2. Säkerställ att löpande räkningar, löner och moms hanteras — betalstopp sker inte automatiskt.\n3. Meddela Bolagsverket om dödsfallet (se uppgiften ovan).\n4. Använd Dokument → Skatteverket härifrån för att begära avregistrering av F-skatt.",
+  "urgency": "week",
+  "time": "Kontakta revisor",
+  "link": null,
+  "phone": [],
+  "resources": [],
+  "triggers": [
+   "foretag"
+  ],
+  "broker_handled": false
+ },
+ {
+  "id": "skulder_inventering",
+  "title": "Inventera skulder noggrant",
+  "description": "Samla en komplett bild av lån, krediter och obetalda räkningar. Skulder betalas av dödsboet innan arv utbetalas.\n\nViktigt: Begravnings- och bouppteckningskostnader prioriteras före alla andra skulder. Om boet inte räcker till kontaktar du borgenärerna och begär anstånd tills bouppteckningen är klar. Du som anhörig är inte personligt betalningsansvarig för den avlidnes skulder.\n\nLista varje skuld med borgenär och belopp under fliken Bouppteckning — samma lista används där boets nettovärde räknas ut.",
+  "urgency": "week",
+  "time": "ca 1–2 timmar",
+  "link": null,
+  "phone": [],
+  "resources": [],
+  "triggers": [
+   "skulder"
+  ],
+  "broker_handled": false
+ },
+ {
+  "id": "skulder_kronofogden",
+  "title": "Kontrollera skulder hos Kronofogden",
+  "description": "Du kan begära ett skuldsaldo direkt hos Kronofogden för att se om det finns registrerade skulder.",
+  "urgency": "week",
+  "time": "ca 15 min",
+  "link": "https://www.kronofogden.se",
+  "phone": [
+   "0771-73 73 00"
+  ],
+  "resources": [],
+  "triggers": [
+   "skulder"
+  ],
+  "broker_handled": false
+ },
+ {
+  "id": "utland_juridik",
+  "title": "Hämta juridisk rådgivning för utlandstillgångar",
+  "description": "Tillgångar i annat land — bankkonto, bostad, pension — lyder under det landets lagar och kräver separat utredning. EU:s arvsförordning (nr 650/2012) gäller om den hemmahörande i Sverige dog inom EU, men utanför EU gäller det ländets egna regler.\n\nBörja med dessa steg:\n1. Kontakta banken i det andra landet och meddela dödsfallet.\n2. Anlita en jurist specialiserad på internationell arvsrätt — fråga begravningsbyrån eller Advokatsamfundet.\n3. Hör med Utrikesdepartementet om konsulär hjälp vid bostad eller tillgångar utanför EU.\n4. Se till att bouppteckningen täcker utlandstillgångarna — en svensk bouppteckning räcker ofta inom EU, men ibland krävs en lokal kopia.",
+  "urgency": "week",
+  "time": "Kontakta jurist",
+  "link": null,
+  "phone": [],
+  "resources": [
+   {
+    "label": "Advokatsamfundet — hitta specialist i internationell arvsrätt",
+    "url": "https://www.advokatsamfundet.se/hitta-advokat"
+   },
+   {
+    "label": "UD — konsulär hjälp vid dödsfall utomlands",
+    "url": "https://www.swedenabroad.se/sv/om-utlandet-for-svenska-medborgare/konsulart-bistand/"
+   }
+  ],
+  "triggers": [
+   "utland"
+  ],
+  "broker_handled": false
+ },
+ {
+  "id": "minderarig_goman",
+  "title": "Utred om god man behövs för minderårigt barn",
+  "description": "Om ett minderårigt barn är delägare i dödsboet kan en god man behöva utses för att representera barnet. En förälder kan inte ensam företräda sitt barn i ett dödsbo där de själva är delägare — det uppstår en intressekonflikt.\n\nKontakta överförmyndaren i din kommun — det är de som hanterar detta. Du hittar dem via din kommuns hemsida (sök \"överförmyndare [kommunens namn]\"). Be om en handläggningstid direkt — processen kan ta några veckor.",
+  "urgency": "today",
+  "time": "Kontakta överförmyndaren",
+  "link": null,
+  "phone": [],
+  "resources": [
+   {
+    "label": "Sveriges Kommuner och Regioner — hitta din överförmyndare",
+    "url": "https://skr.se/skr/demokratiledningstyrning/valmaktfordelning/overformyndare.html"
+   }
+  ],
+  "triggers": [
+   "minderarig"
+  ],
+  "broker_handled": false
+ },
+ {
+  "id": "aktemanskapsforord",
+  "title": "Kontrollera äktenskapsförord / samboavtal",
+  "description": "Äktenskapsförord och samboavtal avgör vad som är giftorättsgods (delas lika) respektive enskild egendom (tillfaller ägaren). Det påverkar direkt hur bouppteckningen ska upprättas och vad som ingår i arvet.\n\nHitta dokumentet: Bland papperen hemma, i bankfack, hos den jurist som upprättade det, eller via Skatteverket (äktenskapsregistret).\n\nOm inget avtal finns: Hela giftorättsgodset ingår i bouppteckningen — det ska delas lika mellan makarna.",
+  "urgency": "week",
+  "time": "ca 30 min + jurist vid behov",
+  "link": null,
+  "phone": [],
+  "resources": [
+   {
+    "label": "Skatteverket — äktenskapsregistret",
+    "url": "https://www.skatteverket.se/privat/folkbokforing/aktenskapochpartnerskap/aktenskapsregistret.html"
+   }
+  ],
+  "triggers": [
+   "giftSambo",
+   "make"
+  ],
+  "broker_handled": false
+ },
+ {
+  "id": "livforsakring_ansokan",
+  "title": "Ansök om livförsäkringsersättning",
+  "description": "En livförsäkring betalar ut ett skattefritt belopp vid dödsfall. Ansökan sker inte automatiskt — du måste aktivt kontakta varje försäkringsbolag.\n\nTre ställen att leta:\n1. Privat livförsäkring — hos försäkringsbolaget (Folksam, If, Skandia, Länsförsäkringar m.fl.)\n2. TGL (Tjänstegrupplivförsäkring) — via arbetsgivaren om den avlidne haft kollektivavtal. Kontakta Afa, Folksam eller KPA beroende på sektor.\n3. Fackförbundets livförsäkring — många fackförbund har egna livförsäkringar via t.ex. Bliwa eller Folksam\n\nDu behöver dödsfallsintyg och den förmånstaginges personnummer. Ansök så snart dödsfallsintyget finns.",
+  "urgency": "week",
+  "time": "ca 1 tim per försäkring",
+  "link": null,
+  "phone": [],
+  "resources": [
+   {
+    "label": "Afa Försäkring — TGL och dödsfall",
+    "url": "https://www.afaforsakring.se/privatperson/dodsfall/"
+   },
+   {
+    "label": "Konsumenternas — jämför livförsäkringar",
+    "url": "https://www.konsumenternas.se/forsakring/livforsakring/"
+   }
+  ],
+  "triggers": [],
+  "broker_handled": false
+ },
+ {
+  "id": "vardepapper_hantering",
+  "title": "Hantera aktier, fonder och värdepapper",
+  "description": "Värdepapper och depåkonton ingår i bouppteckningen och ska värderas per dödsdagen.\n\nViktiga distinktioner:\n— ISK och vanlig depå: ingår i dödsboet och fördelas med arvet\n— Kapitalförsäkring med namngiven förmånstagare: tillfaller förmånstagaren utanför dödsboet — ska ändå noteras i bouppteckningen men fördelas separat\n— Tjänstepension med förmånstagare: samma princip som kapitalförsäkring\n\nSteg nu:\n1. Kontakta banken/mäklaren och meddela dödsfallet\n2. Begär en innehavsförteckning med värde per dödsdagen\n3. Kontakta Euroclear om aktier saknar känd depå",
+  "urgency": "week",
+  "time": "ca 1–2 timmar",
+  "link": null,
+  "phone": [],
+  "resources": [
+   {
+    "label": "Euroclear — aktieägarregistret",
+    "url": "https://www.euroclear.com/sweden/sv/private-individuals/private-individuals-main.html"
+   }
+  ],
+  "triggers": [
+   "vardepapper"
+  ],
+  "broker_handled": false
+ },
+ {
+  "id": "barnpension_ansokan",
+  "title": "Ansök om barnpension",
+  "description": "Barn under 20 år som förlorat en förälder kan ha rätt till barnpension och efterlevandestöd från Försäkringskassan. Ansökan är inte automatisk — du måste aktivt ansöka.\n\nBarnpension: Baseras på den avlidnes livsinkomst. Söks via Försäkringskassan.\nEfterlevandestöd: Kompletterande stöd om barnpensionen är låg. Upp till 18 år.\nTjänstepension: Kontrollera om den avlidne hade ett efterlevandeskydd för barn i sin tjänstepension.\n\nAnsök inom 1 år — du kan inte få retroaktiv utbetalning längre tillbaka.",
+  "urgency": "week",
+  "time": "ca 30 min",
+  "link": "https://www.forsakringskassan.se/privatperson/nar-nagon-dor/barnpension",
+  "phone": [
+   "0771-524 524"
+  ],
+  "resources": [],
+  "triggers": [
+   "barn"
+  ],
+  "broker_handled": false
+ },
+ {
+  "id": "omstallningspension",
+  "title": "Ansök om omställningspension",
+  "description": "Som efterlevande make kan du ha rätt till omställningspension i upp till 12 månader. Syftet är att ge ekonomiskt stöd medan du ställer om livet.\n\nKrav: Du och den avlidna måste ha bott ihop. Du ska inte vara i ålderspension.\nRetroaktiv utbetalning ges ej — ansök snarast efter dödsfallet.\n\nKontakta Pensionsmyndigheten för att kontrollera om du har rätt och för att ansöka.",
+  "urgency": "week",
+  "time": "ca 30 min",
+  "link": "https://www.pensionsmyndigheten.se/privatperson/nar-nagon-dor/omstallningspension",
+  "phone": [
+   "0771-776 776"
+  ],
+  "resources": [],
+  "triggers": [
+   "make"
+  ],
+  "broker_handled": false
+ },
+ {
+  "id": "make_pension",
+  "title": "Kontrollera efterlevandepension",
+  "description": "Som make/maka kan du ha rätt till efterlevandepension. Kontakta Pensionsmyndigheten och eventuella tjänstepensionsbolag.",
+  "urgency": "week",
+  "time": "ca 30 min",
+  "link": "https://www.pensionsmyndigheten.se",
+  "phone": [
+   "0771-776 776"
+  ],
+  "resources": [],
+  "triggers": [
+   "make"
+  ],
+  "broker_handled": false
+ },
+ {
+  "id": "testamente_oppna",
+  "title": "Öppna och bevittna testamentet",
+  "description": "Testamentet ska delges alla arvingar. Ta hjälp av en jurist om du är osäker på hur detta görs korrekt.",
+  "urgency": "week",
+  "time": "ca 1 timme",
+  "link": null,
+  "phone": [],
+  "resources": [],
+  "triggers": [
+   "testamente"
+  ],
+  "broker_handled": false
+ },
+ {
+  "id": "inget_testamente_koll",
+  "title": "Kontrollera om testamente kan finnas",
+  "description": "Kolla i den avlidnes papper, bankfack och hos jurister. Det är vanligare än man tror att testamenten hittas senare.",
+  "urgency": "week",
+  "time": "ca 1 timme",
+  "link": null,
+  "phone": [],
+  "resources": [],
+  "triggers": [
+   "inget_testamente"
+  ],
+  "broker_handled": false
+ },
+ {
+  "id": "fordon_transport",
+  "title": "Byt ägare på fordon",
+  "description": "Fordon i ett dödsbo kräver en manuell process — de digitala tjänsterna hos Transportstyrelsen fungerar inte när säljaren är avliden. Använd registreringsbevisets gula del (Del 2) i original. En dödsboföreträdare skriver under i nuvarande ägares ställe. Den nye ägaren måste teckna trafikförsäkring från ägarbytesdagen.",
+  "urgency": "later",
+  "time": "ca 30 min + posthantering",
+  "link": "https://www.transportstyrelsen.se/sv/vagtrafik/fordon/agarbyte/",
+  "phone": [],
+  "resources": [],
+  "triggers": [
+   "fordon"
+  ],
+  "broker_handled": false
+ },
+ {
+  "id": "husdjur_omplacering",
+  "title": "Ordna omsorg för husdjur",
+  "description": "Husdjur är juridiskt lös egendom och hanteras i bouppteckning och testamente. Om den avlidne hade hund måste ägarbyte registreras i Jordbruksverkets hundregister av den nya ägaren. Behöver djuret omplaceras finns djurhem och uppfödare som kan hjälpa till.",
+  "urgency": "week",
+  "time": "Din tid",
+  "link": "https://www.jordbruksverket.se/djur/hundar-katter-och-harliga-djur/hundar/registrera-din-hund",
+  "phone": [],
+  "resources": [],
+  "triggers": [
+   "husdjur"
+  ],
+  "broker_handled": false
+ },
+ {
+  "id": "hjalpmedel_mediciner",
+  "title": "Återlämna hjälpmedel och mediciner",
+  "description": "Rullstol, säng, lyft och andra medicintekniska produkter är ofta lån från regionen och ska återlämnas rengjorda. Större hjälpmedel hämtas ofta kostnadsfritt — ring regionen eller kommunen. Överblivna mediciner (tabletter, sprutor, krämer) lämnas till närmaste apotek för säker destruktion.",
+  "urgency": "week",
+  "time": "ca 30 min",
+  "link": null,
+  "phone": [],
+  "resources": [],
+  "triggers": [],
+  "broker_handled": false
+ },
+ {
+  "id": "bostadsavveckling",
+  "title": "Töm och städa bostaden",
+  "description": "Samordna med övriga arvingar vad som sparas, säljas eller skänks bort. Gör det i god tid — en tom bostad säljs snabbare och minskar löpande hyra eller avgift som annars belastar dödsboet.\n\nDonera / sälja: Stadsmissionen, Myrorna och Erikshjälpen hämtar möbler och kläder kostnadsfritt. Blocket och Facebook Marketplace fungerar bra för lösa föremål. Begravningsbyrån kan rekommendera lokala aktörer.\n\nAnlita städhjälp: Specialiserade dödsboföretag hanterar hel tömning och städ. Typisk kostnad: 5 000–20 000 kr beroende på bostadens storlek. Betalas ur dödsboets tillgångar.\n\nRUT-avdraget gäller inte dödsbo — dödsboet är en juridisk person och Skatteverket medger inte skattereduktion.",
+  "urgency": "later",
+  "time": "Dagar–veckor",
+  "link": null,
+  "phone": [],
+  "resources": [],
+  "triggers": [],
+  "broker_handled": false
+ }
+]

@@ -9,7 +9,9 @@
     "keys": "node scripts/keys/menu.mjs",
     "keys:sync": "node scripts/keys/sync.mjs",
     "keys:rotate": "node scripts/keys/rotate.mjs",
-    "keys:open": "node scripts/keys/open.mjs"
+    "keys:open": "node scripts/keys/open.mjs",
+    "llms:build": "node scripts/build-llms-full.mjs",
+    "plan:build": "node scripts/build-plan-data.mjs"
   },
   "dependencies": {
     "stripe": "^22.1.1",

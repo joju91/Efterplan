@@ -2,3 +2,15 @@ User-agent: *
 Allow: /
 
 Sitemap: https://efterplan.se/sitemap.xml
+
+# AI-sökning och assistenter: välkomna att läsa och citera (se llms.txt / llms-full.txt)
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+Allow: /

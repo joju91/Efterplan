@@ -1,0 +1,57 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Efterplan Plan API",
+    "version": "1.0.0",
+    "description": "Gratis, deterministiskt API som ger en personlig checklista med tidsgränser för anhöriga efter ett dödsfall i Sverige. Inga personuppgifter skickas eller lagras. Allmän vägledning, inte juridisk rådgivning."
+  },
+  "servers": [{ "url": "https://efterplan.se" }],
+  "paths": {
+    "/api/plan": {
+      "get": {
+        "operationId": "getPlan",
+        "summary": "Skapa personlig checklista efter dödsfall",
+        "description": "Ställ de frågor som behövs till användaren (relation, fastighet, testamente m.fl.) och anropa. Uppgifterna kommer i prioriterad ordning: today, week, later. Visa användaren next_step.url så hen kan fortsätta i verktyget.",
+        "parameters": [
+          { "name": "relation", "in": "query", "schema": { "type": "string", "enum": ["make", "förälder", "barn", "syskon", "annan"] }, "description": "Användarens relation till den avlidne." },
+          { "name": "dodsdatum", "in": "query", "schema": { "type": "string", "format": "date" }, "description": "Dödsdatum ÅÅÅÅ-MM-DD. Ger exakta frister." },
+          { "name": "testamente", "in": "query", "schema": { "type": "boolean" }, "description": "Finns testamente." },
+          { "name": "fastighet", "in": "query", "schema": { "type": "boolean" }, "description": "Ägde bostad (villa, fritidshus, bostadsrätt)." },
+          { "name": "bostadTyp", "in": "query", "schema": { "type": "string", "enum": ["villa", "brf", "lantbruk"] } },
+          { "name": "maklare", "in": "query", "schema": { "type": "boolean" }, "description": "Mäklare anlitas för försäljning." },
+          { "name": "hyresratt", "in": "query", "schema": { "type": "boolean" } },
+          { "name": "foretag", "in": "query", "schema": { "type": "boolean" }, "description": "Ägde företag." },
+          { "name": "skulder", "in": "query", "schema": { "type": "boolean" } },
+          { "name": "utland", "in": "query", "schema": { "type": "boolean" }, "description": "Tillgångar eller anknytning utomlands." },
+          { "name": "minderarig", "in": "query", "schema": { "type": "boolean" }, "description": "Minderåriga arvingar." },
+          { "name": "barn", "in": "query", "schema": { "type": "boolean" } },
+          { "name": "giftSambo", "in": "query", "schema": { "type": "boolean" }, "description": "Var gift eller sambo." },
+          { "name": "fordon", "in": "query", "schema": { "type": "boolean" } },
+          { "name": "husdjur", "in": "query", "schema": { "type": "boolean" } },
+          { "name": "vardepapper", "in": "query", "schema": { "type": "boolean" } },
+          { "name": "litetDodsbo", "in": "query", "schema": { "type": "boolean" }, "description": "Litet dödsbo (tillgångarna räcker bara till begravningen) – ger dödsboanmälan i stället för bouppteckning." }
+        ],
+        "responses": {
+          "200": {
+            "description": "Checklista",
+            "content": { "application/json": { "schema": {
+              "type": "object",
+              "properties": {
+                "count": { "type": "integer" },
+                "deadlines": { "type": "object", "description": "Endast om dodsdatum skickades." },
+                "tasks": { "type": "array", "items": { "type": "object", "properties": {
+                  "order": { "type": "integer" }, "id": { "type": "string" }, "title": { "type": "string" },
+                  "description": { "type": "string" }, "urgency": { "type": "string", "enum": ["today", "week", "later"] },
+                  "time": { "type": "string" }, "link": { "type": ["string", "null"] },
+                  "phone": { "type": "array", "items": { "type": "string" } },
+                  "resources": { "type": "array", "items": { "type": "object" } } } } },
+                "next_step": { "type": "object", "properties": { "text": { "type": "string" }, "url": { "type": "string" } } },
+                "disclaimer": { "type": "string" }
+              } } } }
+          }
+        }
+      },
+      "post": { "operationId": "postPlan", "summary": "Samma som GET, med JSON-body", "requestBody": { "content": { "application/json": { "schema": { "type": "object" } } } }, "responses": { "200": { "description": "Checklista" } } }
+    }
+  }
+}
