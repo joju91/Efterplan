@@ -1,4 +1,4 @@
-// Plockar ut TASK_LIBRARY ur app.js till api/_plan-data.json så att /api/plan
+// Plockar ut TASK_LIBRARY ur app.js till lib/plan-data.json så att /api/plan
 // ger exakt samma uppgifter som sajten. Kör: npm run plan:build
 import { readFileSync, writeFileSync } from 'node:fs';
 const lines = readFileSync('app.js', 'utf8').split('\n');
@@ -12,5 +12,5 @@ const tasks = lib.map(t => ({
   resources: (t.resources || []).map(r => ({ label: r.label, url: r.url })),
   triggers: t.triggers || [], broker_handled: !!t.maklarhanterad,
 }));
-writeFileSync('api/_plan-data.json', JSON.stringify(tasks, null, 1));
-console.log(`api/_plan-data.json: ${tasks.length} uppgifter`);
+writeFileSync('lib/plan-data.json', JSON.stringify(tasks, null, 1));
+console.log(`lib/plan-data.json: ${tasks.length} uppgifter`);
