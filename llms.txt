@@ -74,4 +74,5 @@ Fakta om tjänsten:
 ## Optional
 
 - [Framtidsfullmakt](https://efterplan.se/framtidsfullmakt.html): Planera i förväg — så skriver du en giltig framtidsfullmakt.
+- [Hela innehållet i klartext](https://efterplan.se/llms-full.txt): Alla guider i en fil för LLM-läsare.
 - [Sitemap](https://efterplan.se/sitemap.xml): Alla sidor med senaste ändringsdatum.
