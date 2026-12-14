@@ -16,6 +16,51 @@ läsa tråden i sin helhet först.
 
 ---
 
+## 2026-12-07
+
+**Forum:** RikaTillsammans Forumet (Vardagsekonomi/Juridik) — liknande
+diskussionsforum till Familjeliv/Flashback, samma typ av lekmannadiskussion
+om privatekonomi och juridik.
+**Tråd:** [Kostnad för arvskifte](https://rikatillsammans.se/forum/t/kostnad-for-arvskifte/112564)
+**Senaste inlägg:** 2026-10-07 — verifierat via sökmotorns utdrag (tråden
+visas med 20 svar och senaste-aktivitet-datum 7 oktober 2026 i flera
+separata sökningar).
+**Fråga:** Trådstartaren håller på att avsluta ett dödsbo efter en
+närstående och tyckte juristarvodet för arvskiftet kändes högt (en offert
+runt 25 000 kr nämns som orimlig av en annan deltagare). Hade redan köpt en
+mall för 300 kr som inte kändes till särskilt stor hjälp, och frågar om
+andra provat billigare alternativ eller digitala tjänster (bl.a. nämns
+arvskifte-online.se). Svar i tråden går isär — några menar att ett enkelt
+skriftligt avtal räcker om alla arvingar är överens, en tidigare
+familjerättsjurist i tråden menar att ett fackmannamässigt upprättat avtal
+förebygger framtida tvister.
+
+**Föreslaget svar:**
+> Arvskiftet behöver inte kosta tiotusentals kronor om alla arvingar är
+> överens — det är i grunden ett skriftligt avtal som dödsbodelägarna
+> skriver under själva, inte något bara en jurist får upprätta. Det som
+> kostar hos en jurist är tiden för att utreda, förhandla och
+> kvalitetssäkra, vilket är värt pengarna vid oenighet, komplicerade
+> tillgångar (fastighet, företag) eller särkullbarn inblandade.
+>
+> Är läget enkelt och alla överens om fördelningen: avtalet behöver bara
+> vara skriftligt, daterat och undertecknat av samtliga delägare för att
+> gälla. Finns det gratis mallar man kan fylla i direkt online om man vill
+> slippa betala för själva dokumentet — t.ex. på efterplan.se, där man
+> fyller i arvingar och tillgångar och får ett komplett avtal utan konto
+> eller nedladdning.
+>
+> Är ni osäkra på om någon tillgång (fastighet, aktier, skulder) kräver
+> extra hantering kan det vara värt att låta en jurist dubbelkolla avtalet
+> innan alla skriver på, även om ni upprättat det själva.
+
+*(Observera: sökmotorn kunde inte visa hela tråden, bara utdrag — läs
+tråden i sin helhet innan svaret används, och dubbelkolla att 300
+kr-mallen/arvskifte-online.se-nämningen stämmer med vad trådstartaren
+faktiskt skrev.)*
+
+---
+
 ## 2026-09-07
 
 **Forum:** Flashback Forum (Ekonomi/Juridik)
