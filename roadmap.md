@@ -1028,3 +1028,12 @@ Inga nya tickets. Alla granskningsfynd hade befintliga ☐/✔-tickets:
 | ID | Task | Date | Phase | Source | Priority | Type | Status |
 |----|------|------|-------|--------|----------|------|--------|
 | T334 | **Owner:** Verifiera att PR #207 fungerar live (sandboxen når inte efterplan.se). Öppna `https://efterplan.se/api/plan?relation=make&dodsdatum=2026-12-15` — ska ge JSON med `tasks` och `deadlines`. Kör sedan `claude mcp add --transport http efterplan https://efterplan.se/api/mcp`. Rewrites i `vercel.json` och att funktionsgränsen (12) håller är otestat i produktion. | 2026-12-11 | Drift | PR #207 | 🟠 | Infra | ☐ |
+
+---
+
+# 🔍 VECKORAPPORT-TICKETS — 2026-12-14
+
+| ID | Task | Date | Phase | Source | Priority | Type | Status |
+|----|------|------|-------|--------|----------|------|--------|
+| T335 | `llms-full.txt` saknar automatisk uppdatering — filen är statisk och skapades 2026-12-11 men innehållet på 92 sidor förändras löpande. Lägg till ett GitHub Actions-jobb (trigger: push till main eller schema veckovis) som regenererar `llms-full.txt` och `llms.txt` från HTML-sidorna. Liknande mönster: `.github/workflows/update-sitemap.yml`. Filer: `llms-full.txt`, `llms.txt`, `.github/workflows/`. Issue: https://github.com/joju91/Efterplan/issues/209 | 2026-12-14 | Fas 12 | Veckorapport | 🟡 | Dev/SEO | ☐ |
+| T336 | `lib/plan.js` och `lib/mcp.js` saknar enhetstester — de nya serversidiga MCP/plan-funktionerna (`parseInput`, `buildPlan`, `handle`) har ingen automatisk testning och regressionsskydd saknas inför framtida ändringar. Lägg till grundläggande tester med Node.js `--test` (inga nya beroenden). Filer: `lib/plan.js`, `lib/mcp.js`. Issue: https://github.com/joju91/Efterplan/issues/210 | 2026-12-14 | Fas 12 | Veckorapport | 🟡 | Dev | ☐ |
