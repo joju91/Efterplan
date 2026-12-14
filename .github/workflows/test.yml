@@ -1,0 +1,35 @@
+name: Tester (lib/)
+
+# Enhetstester för /api/plan och /api/mcp (lib/plan.js, lib/mcp.js).
+# node --test, inga beroenden. Körs i två tidszoner så att datumfrister inte
+# kan glida beroende på serverns TZ.
+on:
+  pull_request:
+    paths: ['lib/**', 'api/**', 'app.js', 'package.json', '.github/workflows/test.yml']
+  push:
+    branches: [main]
+    paths: ['lib/**', 'api/**', 'app.js', 'package.json']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        tz: ['UTC', 'Europe/Stockholm']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: lib/plan-data.json är i synk med app.js
+        run: |
+          node scripts/build-plan-data.mjs
+          git diff --exit-code lib/plan-data.json || { echo "::error::Kör npm run plan:build och committa lib/plan-data.json"; exit 1; }
+      - name: npm test
+        env:
+          TZ: ${{ matrix.tz }}
+        run: npm test

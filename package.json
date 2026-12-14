@@ -11,7 +11,8 @@
     "keys:rotate": "node scripts/keys/rotate.mjs",
     "keys:open": "node scripts/keys/open.mjs",
     "llms:build": "node scripts/build-llms-full.mjs",
-    "plan:build": "node scripts/build-plan-data.mjs"
+    "plan:build": "node scripts/build-plan-data.mjs",
+    "test": "node --test \"lib/*.test.js\""
   },
   "dependencies": {
     "stripe": "^22.1.1",
