@@ -16,6 +16,24 @@ läsa tråden i sin helhet först.
 
 ---
 
+## 2026-11-30
+
+**Forum:** Flashback Forum (Ekonomi/Juridik)
+**Tråd:** [Dödsboets pengar hos anlitad jurist — vem har rätt att förvalta dem?](https://www.flashback.org/t3736208) *(titel ej bekräftad — sökmotorns utdrag visade inte trådens rubrik, bara innehåll i enskilda inlägg)*
+**Senaste inlägg:** 2026-06-30 — verifierat via sökmotorns utdrag (samma datum/tid återkom konsekvent i flera separata sökningar på exakt denna URL).
+**Fråga:** Diskussion om var/hur ett dödsbos pengar ska hanteras. Minst en deltagare ifrågasätter om en anlitad jurist har rätt att själv förvalta dödsboets pengar utan att samtliga dödsbodelägare gett jurist en gemensam fullmakt för det — ett konkret, verkligt scenario snarare än en hypotetisk fråga.
+
+**Föreslaget svar:**
+> Bra fråga att ställa — en jurist (eller någon annan) har inte rätt att själv förvalta eller flytta dödsboets pengar bara för att hen anlitats för bouppteckningen. Så länge dödsboet inte är skiftat äger alla dödsbodelägare det tillsammans, och beslut om boets pengar — t.ex. att ta ut eller placera om dem — kräver att samtliga delägare är överens, eller att de gett en gemensam fullmakt till den som ska agera för boets räkning.
+>
+> Konkret: be juristen visa vilken fullmakt hen har och av vem den är undertecknad. Om inte alla dödsbodelägare skrivit under går det inte att hävda att "juristen sköter det" — det är fortfarande delägarna som bestämmer. Om ni inte kommer överens kan tingsrätten utse en boutredningsman som tar över förvaltningen tills boet är klart.
+>
+> Lycka till — det är klokt att reda ut såna här frågor så tidigt som möjligt, innan pengarna är flyttade.
+
+*(Observera: sökmotorn kunde inte visa hela tråden eller dess exakta rubrik, bara utdrag ur några inlägg — läs tråden i sin helhet innan du bedömer om svaret stämmer med den faktiska situationen.)*
+
+---
+
 ## 2026-09-07
 
 **Forum:** Flashback Forum (Ekonomi/Juridik)
