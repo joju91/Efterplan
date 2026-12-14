@@ -1,0 +1,47 @@
+name: Update llms-full.txt
+
+# Regenererar llms-full.txt (guideinnehållet i klartext för AI-läsare) när en
+# sida, llms.txt eller byggskriptet ändras. llms-full.txt ligger inte i paths,
+# så bot-committen triggar inte sig själv igen.
+on:
+  push:
+    branches: [main]
+    paths:
+      - '*.html'
+      - 'llms.txt'
+      - 'scripts/build-llms-full.mjs'
+  workflow_dispatch:
+
+permissions:
+  contents: write # pushar uppdaterad llms-full.txt tillbaka till main
+
+concurrency:
+  group: update-llms
+  cancel-in-progress: false
+
+jobs:
+  update-llms:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Bygg llms-full.txt
+        run: node scripts/build-llms-full.mjs
+      - name: Committa och pusha om filen ändrats
+        run: |
+          if git diff --quiet llms-full.txt; then
+            echo "Ingen förändring i llms-full.txt." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name  "efterplan-bot"
+          git config user.email "efterplan-bot@users.noreply.github.com"
+          git add llms-full.txt
+          git commit -m "Auto: uppdatera llms-full.txt (GitHub Actions)"
+          # update-sitemap.yml kan pusha samtidigt; rebasa och försök igen
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && break
+            sleep $((i * 10))
+          done
+          echo "✅ llms-full.txt uppdaterad." >> "$GITHUB_STEP_SUMMARY"
